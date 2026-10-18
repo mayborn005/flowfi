@@ -75,6 +75,8 @@ class StreamBuilder:
         # that callers override when building.
         from stellar_sdk import Address
 
+import utils.transport
+import utils.session
         # Use the contract ID as a placeholder; actual source is supplied
         # by the signer at submission time. We initialise with 0 sequence.
         self._tx_builder = TransactionBuilder(
